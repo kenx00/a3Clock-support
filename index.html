@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>a3Clock — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.65; }
+  h1 { font-size: 1.6em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  .meta { color: #666; font-size: 0.9em; margin-bottom: 2em; }
+  code { background: rgba(127,127,127,.15); border-radius: 4px; padding: 1px 5px; }
+</style>
+</head>
+<body>
+<h1>a3Clock Support</h1>
+<p class="meta">Holiday-aware alarm clock for iPhone · English / 简体中文 / 繁體中文</p>
+
+<p>Need help? Have a question, found a bug, or have a feature request? <a href="https://github.com/kenx00/a3Clock-support/issues/new">Open a GitHub issue</a> and we'll get back to you within a few days.</p>
+
+<h2>How does "Skip Holidays" work?</h2>
+<p>Each alarm has a <em>Skip Holidays</em> toggle. When enabled, a3Clock checks the holiday calendar on the days it schedules the alarm: if that day is a public holiday (from the built-in feed), a feed you subscribed to, or one of your custom holidays, the alarm is not scheduled for that day — so you can sleep in. The app keeps rescheduling itself in the background as new holidays are published.</p>
+
+<h2>How do I back up my data?</h2>
+<p>Go to <code>Settings → Export Data</code> to save your categories and custom holidays as a JSON file. Use <code>Settings → Import Data</code> to restore them on this or another device. Alarms themselves live in iOS's notification system; re-create them after restoring, or keep the same device.</p>
+
+<h2>How do I add my own days off?</h2>
+<p>Open <code>Settings → Custom Holidays</code> and add a date and label (vacation, comp day, anything). These count as holidays for every alarm with <em>Skip Holidays</em> enabled.</p>
+
+<h2>The app is in the wrong language</h2>
+<p>Change it under <code>Settings → Language</code> (English, 简体中文, 繁體中文) and restart the app once when prompted.</p>
+
+<h2>Privacy</h2>
+<p>a3Clock collects no data — see the <a href="privacy.html">Privacy Policy</a>.</p>
+</body>
+</html>
